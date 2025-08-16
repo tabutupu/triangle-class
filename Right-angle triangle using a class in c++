@@ -1,0 +1,22 @@
+//a program that is able to display the right-angle parttern
+#include <iostream>
+using namespace std;
+class shaheen{
+    public:
+    int rows;
+    
+};
+int main() {
+shaheen steve;
+int x;
+int z;
+cout<<"Enter the number of Rows:";
+cin>>steve.rows;
+for(x=1;x<=steve.rows;x++){
+    for(z=1;z<=x;z++){
+    cout<<"*";
+}
+cout<<endl;
+}
+    return 0;
+}
